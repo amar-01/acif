@@ -1,0 +1,3173 @@
+[
+  {
+    "timestamp": 1765980319.3798308,
+    "node_id": "node-1",
+    "cpu": 27.5,
+    "memory": 87.9,
+    "disk": 3.7,
+    "bytes_sent": 44123850,
+    "bytes_recv": 449742104,
+    "packets_sent": 136468,
+    "packets_recv": 375590,
+    "process_count": 292,
+    "anomaly_score": 0.013879988342523575,
+    "threshold": 0.013879988342523575,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980325.585206,
+    "node_id": "node-1",
+    "cpu": 9.2,
+    "memory": 88.4,
+    "disk": 3.7,
+    "bytes_sent": 44136491,
+    "bytes_recv": 449757960,
+    "packets_sent": 136507,
+    "packets_recv": 375628,
+    "process_count": 291,
+    "anomaly_score": 0.011904527433216572,
+    "threshold": 0.014867718797177076,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980331.7071452,
+    "node_id": "node-1",
+    "cpu": 21.3,
+    "memory": 88.7,
+    "disk": 3.7,
+    "bytes_sent": 44139478,
+    "bytes_recv": 449769035,
+    "packets_sent": 136519,
+    "packets_recv": 375656,
+    "process_count": 289,
+    "anomaly_score": 0.008183025754988194,
+    "threshold": 0.016046326017329873,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980337.8242214,
+    "node_id": "node-1",
+    "cpu": 16.0,
+    "memory": 88.8,
+    "disk": 3.7,
+    "bytes_sent": 44153145,
+    "bytes_recv": 449784085,
+    "packets_sent": 136539,
+    "packets_recv": 375682,
+    "process_count": 289,
+    "anomaly_score": 0.008195663802325726,
+    "threshold": 0.015446786909580353,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980343.8954003,
+    "node_id": "node-1",
+    "cpu": 6.2,
+    "memory": 88.8,
+    "disk": 3.7,
+    "bytes_sent": 44164108,
+    "bytes_recv": 449789159,
+    "packets_sent": 136564,
+    "packets_recv": 375709,
+    "process_count": 289,
+    "anomaly_score": 0.011042614467442036,
+    "threshold": 0.01504753640122002,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980350.0151038,
+    "node_id": "node-1",
+    "cpu": 13.4,
+    "memory": 89.4,
+    "disk": 3.7,
+    "bytes_sent": 44173981,
+    "bytes_recv": 449804427,
+    "packets_sent": 136590,
+    "packets_recv": 375738,
+    "process_count": 289,
+    "anomaly_score": 0.007248902693390846,
+    "threshold": 0.014826904707347176,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980356.1047301,
+    "node_id": "node-1",
+    "cpu": 35.9,
+    "memory": 91.0,
+    "disk": 3.7,
+    "bytes_sent": 44186280,
+    "bytes_recv": 449820356,
+    "packets_sent": 136627,
+    "packets_recv": 375777,
+    "process_count": 290,
+    "anomaly_score": 0.008911125361919403,
+    "threshold": 0.014382969702347318,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980362.2594433,
+    "node_id": "node-1",
+    "cpu": 46.4,
+    "memory": 90.5,
+    "disk": 3.7,
+    "bytes_sent": 44199993,
+    "bytes_recv": 449849296,
+    "packets_sent": 136671,
+    "packets_recv": 375851,
+    "process_count": 292,
+    "anomaly_score": 0.017013153061270714,
+    "threshold": 0.01708934012455705,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980368.3848379,
+    "node_id": "node-1",
+    "cpu": 25.0,
+    "memory": 90.3,
+    "disk": 3.7,
+    "bytes_sent": 44212216,
+    "bytes_recv": 449864732,
+    "packets_sent": 136698,
+    "packets_recv": 375883,
+    "process_count": 292,
+    "anomaly_score": 0.007248574867844582,
+    "threshold": 0.016740687053077203,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980374.5275967,
+    "node_id": "node-1",
+    "cpu": 14.4,
+    "memory": 90.1,
+    "disk": 3.7,
+    "bytes_sent": 44244566,
+    "bytes_recv": 449900965,
+    "packets_sent": 136778,
+    "packets_recv": 375961,
+    "process_count": 292,
+    "anomaly_score": 0.007867291569709778,
+    "threshold": 0.016351403427111874,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980380.6634915,
+    "node_id": "node-1",
+    "cpu": 47.6,
+    "memory": 93.2,
+    "disk": 3.7,
+    "bytes_sent": 44247645,
+    "bytes_recv": 449901827,
+    "packets_sent": 136785,
+    "packets_recv": 375971,
+    "process_count": 292,
+    "anomaly_score": 0.02277533710002899,
+    "threshold": 0.02066026510732305,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980386.8310719,
+    "node_id": "node-1",
+    "cpu": 4.1,
+    "memory": 87.3,
+    "disk": 3.7,
+    "bytes_sent": 44276109,
+    "bytes_recv": 449929153,
+    "packets_sent": 136843,
+    "packets_recv": 376052,
+    "process_count": 292,
+    "anomaly_score": 0.02079700492322445,
+    "threshold": 0.022478090223715823,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980392.9806266,
+    "node_id": "node-1",
+    "cpu": 5.1,
+    "memory": 86.2,
+    "disk": 3.7,
+    "bytes_sent": 44278840,
+    "bytes_recv": 449940114,
+    "packets_sent": 136846,
+    "packets_recv": 376078,
+    "process_count": 289,
+    "anomaly_score": 0.02470666915178299,
+    "threshold": 0.025094915671218916,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980399.1482117,
+    "node_id": "node-1",
+    "cpu": 7.0,
+    "memory": 86.6,
+    "disk": 3.7,
+    "bytes_sent": 44281652,
+    "bytes_recv": 449940464,
+    "packets_sent": 136850,
+    "packets_recv": 376082,
+    "process_count": 290,
+    "anomaly_score": 0.021384768187999725,
+    "threshold": 0.026019152690733648,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980405.2878973,
+    "node_id": "node-1",
+    "cpu": 2.9,
+    "memory": 86.3,
+    "disk": 3.7,
+    "bytes_sent": 44290623,
+    "bytes_recv": 449941217,
+    "packets_sent": 136858,
+    "packets_recv": 376093,
+    "process_count": 290,
+    "anomaly_score": 0.025395162403583527,
+    "threshold": 0.02774139168842189,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980411.4322035,
+    "node_id": "node-1",
+    "cpu": 4.0,
+    "memory": 86.4,
+    "disk": 3.7,
+    "bytes_sent": 44293353,
+    "bytes_recv": 449941489,
+    "packets_sent": 136861,
+    "packets_recv": 376096,
+    "process_count": 290,
+    "anomaly_score": 0.02412697859108448,
+    "threshold": 0.02875214634918824,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980417.5820162,
+    "node_id": "node-1",
+    "cpu": 1.9,
+    "memory": 86.5,
+    "disk": 3.7,
+    "bytes_sent": 44300814,
+    "bytes_recv": 449949140,
+    "packets_sent": 136875,
+    "packets_recv": 376113,
+    "process_count": 290,
+    "anomaly_score": 0.024597976356744766,
+    "threshold": 0.02964447101928324,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980423.7302628,
+    "node_id": "node-1",
+    "cpu": 19.3,
+    "memory": 86.9,
+    "disk": 3.7,
+    "bytes_sent": 44303668,
+    "bytes_recv": 449960221,
+    "packets_sent": 136880,
+    "packets_recv": 376141,
+    "process_count": 290,
+    "anomaly_score": 0.016734251752495766,
+    "threshold": 0.029321470109568943,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980429.881221,
+    "node_id": "node-1",
+    "cpu": 29.7,
+    "memory": 88.1,
+    "disk": 3.7,
+    "bytes_sent": 44306560,
+    "bytes_recv": 449960588,
+    "packets_sent": 136888,
+    "packets_recv": 376145,
+    "process_count": 291,
+    "anomaly_score": 0.012508364394307137,
+    "threshold": 0.02886570377187827,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980436.073742,
+    "node_id": "node-1",
+    "cpu": 16.3,
+    "memory": 89.3,
+    "disk": 3.7,
+    "bytes_sent": 44346404,
+    "bytes_recv": 450022257,
+    "packets_sent": 136969,
+    "packets_recv": 376244,
+    "process_count": 293,
+    "anomaly_score": 0.010832475498318672,
+    "threshold": 0.028451874813074596,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980442.218525,
+    "node_id": "node-1",
+    "cpu": 12.0,
+    "memory": 90.4,
+    "disk": 3.7,
+    "bytes_sent": 44472494,
+    "bytes_recv": 450069268,
+    "packets_sent": 137120,
+    "packets_recv": 376364,
+    "process_count": 292,
+    "anomaly_score": 0.008456200361251831,
+    "threshold": 0.028132800442250097,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980448.4262476,
+    "node_id": "node-1",
+    "cpu": 7.8,
+    "memory": 90.5,
+    "disk": 3.7,
+    "bytes_sent": 44483456,
+    "bytes_recv": 450079303,
+    "packets_sent": 137151,
+    "packets_recv": 376394,
+    "process_count": 293,
+    "anomaly_score": 0.011685721576213837,
+    "threshold": 0.02775274581965747,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980454.5766175,
+    "node_id": "node-1",
+    "cpu": 52.5,
+    "memory": 93.3,
+    "disk": 3.7,
+    "bytes_sent": 44498078,
+    "bytes_recv": 450140859,
+    "packets_sent": 137199,
+    "packets_recv": 376480,
+    "process_count": 297,
+    "anomaly_score": 0.04141082614660263,
+    "threshold": 0.032638924038731004,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980460.7775264,
+    "node_id": "node-1",
+    "cpu": 72.0,
+    "memory": 89.2,
+    "disk": 3.7,
+    "bytes_sent": 44604117,
+    "bytes_recv": 453674586,
+    "packets_sent": 137730,
+    "packets_recv": 379387,
+    "process_count": 297,
+    "anomaly_score": 0.06382136791944504,
+    "threshold": 0.04310309376346684,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980466.9404986,
+    "node_id": "node-1",
+    "cpu": 13.4,
+    "memory": 89.1,
+    "disk": 3.7,
+    "bytes_sent": 44642525,
+    "bytes_recv": 453848851,
+    "packets_sent": 137831,
+    "packets_recv": 379591,
+    "process_count": 299,
+    "anomaly_score": 0.036847472190856934,
+    "threshold": 0.04443988144776782,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980473.104578,
+    "node_id": "node-1",
+    "cpu": 50.2,
+    "memory": 89.7,
+    "disk": 3.7,
+    "bytes_sent": 44707549,
+    "bytes_recv": 454127812,
+    "packets_sent": 138030,
+    "packets_recv": 379907,
+    "process_count": 301,
+    "anomaly_score": 0.059603407979011536,
+    "threshold": 0.0500144953994357,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980479.2772353,
+    "node_id": "node-1",
+    "cpu": 13.9,
+    "memory": 90.0,
+    "disk": 3.7,
+    "bytes_sent": 44746372,
+    "bytes_recv": 454153932,
+    "packets_sent": 138078,
+    "packets_recv": 379972,
+    "process_count": 305,
+    "anomaly_score": 0.08307831734418869,
+    "threshold": 0.06020915803019977,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980485.4224224,
+    "node_id": "node-1",
+    "cpu": 25.3,
+    "memory": 89.8,
+    "disk": 3.7,
+    "bytes_sent": 44923019,
+    "bytes_recv": 454298607,
+    "packets_sent": 138225,
+    "packets_recv": 380233,
+    "process_count": 304,
+    "anomaly_score": 0.07270096242427826,
+    "threshold": 0.06573782371249745,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980491.5850995,
+    "node_id": "node-1",
+    "cpu": 13.6,
+    "memory": 90.4,
+    "disk": 3.7,
+    "bytes_sent": 44954285,
+    "bytes_recv": 454332664,
+    "packets_sent": 138306,
+    "packets_recv": 380324,
+    "process_count": 302,
+    "anomaly_score": 0.05550755560398102,
+    "threshold": 0.06764872413893755,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980497.752279,
+    "node_id": "node-1",
+    "cpu": 16.3,
+    "memory": 91.3,
+    "disk": 3.7,
+    "bytes_sent": 45206387,
+    "bytes_recv": 454495875,
+    "packets_sent": 138578,
+    "packets_recv": 380679,
+    "process_count": 301,
+    "anomaly_score": 0.04699042811989784,
+    "threshold": 0.06837107455774175,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980503.9143114,
+    "node_id": "node-1",
+    "cpu": 28.2,
+    "memory": 88.4,
+    "disk": 3.7,
+    "bytes_sent": 45235468,
+    "bytes_recv": 454514702,
+    "packets_sent": 138629,
+    "packets_recv": 380740,
+    "process_count": 301,
+    "anomaly_score": 0.05294995754957199,
+    "threshold": 0.06961277412886685,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980510.0755332,
+    "node_id": "node-1",
+    "cpu": 18.1,
+    "memory": 84.6,
+    "disk": 3.7,
+    "bytes_sent": 45351206,
+    "bytes_recv": 454711831,
+    "packets_sent": 138722,
+    "packets_recv": 380996,
+    "process_count": 300,
+    "anomaly_score": 0.07397962361574173,
+    "threshold": 0.07347991752031338,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980516.2052011,
+    "node_id": "node-1",
+    "cpu": 27.5,
+    "memory": 86.1,
+    "disk": 3.7,
+    "bytes_sent": 45388840,
+    "bytes_recv": 454742197,
+    "packets_sent": 138763,
+    "packets_recv": 381093,
+    "process_count": 298,
+    "anomaly_score": 0.047965213656425476,
+    "threshold": 0.07388225926045588,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980522.386304,
+    "node_id": "node-1",
+    "cpu": 18.9,
+    "memory": 86.5,
+    "disk": 3.7,
+    "bytes_sent": 45422003,
+    "bytes_recv": 454782564,
+    "packets_sent": 138836,
+    "packets_recv": 381190,
+    "process_count": 297,
+    "anomaly_score": 0.03934675082564354,
+    "threshold": 0.07365576305441567,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980528.5143516,
+    "node_id": "node-1",
+    "cpu": 29.6,
+    "memory": 87.9,
+    "disk": 3.7,
+    "bytes_sent": 45426864,
+    "bytes_recv": 454787305,
+    "packets_sent": 138873,
+    "packets_recv": 381233,
+    "process_count": 297,
+    "anomaly_score": 0.031559497117996216,
+    "threshold": 0.07308653442684807,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980534.678758,
+    "node_id": "node-1",
+    "cpu": 29.9,
+    "memory": 85.6,
+    "disk": 3.7,
+    "bytes_sent": 45468601,
+    "bytes_recv": 454800634,
+    "packets_sent": 138936,
+    "packets_recv": 381311,
+    "process_count": 296,
+    "anomaly_score": 0.04313981533050537,
+    "threshold": 0.07309048241113025,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980540.8174174,
+    "node_id": "node-1",
+    "cpu": 19.3,
+    "memory": 87.5,
+    "disk": 3.7,
+    "bytes_sent": 45473280,
+    "bytes_recv": 454805474,
+    "packets_sent": 138970,
+    "packets_recv": 381351,
+    "process_count": 296,
+    "anomaly_score": 0.028409939259290695,
+    "threshold": 0.0724658409588887,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980546.957678,
+    "node_id": "node-1",
+    "cpu": 22.7,
+    "memory": 87.8,
+    "disk": 3.7,
+    "bytes_sent": 45546262,
+    "bytes_recv": 454843957,
+    "packets_sent": 139036,
+    "packets_recv": 381501,
+    "process_count": 296,
+    "anomaly_score": 0.026813868433237076,
+    "threshold": 0.07183294481989401,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980553.1061194,
+    "node_id": "node-1",
+    "cpu": 16.8,
+    "memory": 87.0,
+    "disk": 3.7,
+    "bytes_sent": 45573592,
+    "bytes_recv": 454848830,
+    "packets_sent": 139059,
+    "packets_recv": 381543,
+    "process_count": 296,
+    "anomaly_score": 0.031817853450775146,
+    "threshold": 0.0713484889373583,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980559.2660549,
+    "node_id": "node-1",
+    "cpu": 17.6,
+    "memory": 87.7,
+    "disk": 3.7,
+    "bytes_sent": 45596197,
+    "bytes_recv": 454876566,
+    "packets_sent": 139112,
+    "packets_recv": 381609,
+    "process_count": 296,
+    "anomaly_score": 0.027611277997493744,
+    "threshold": 0.07077695840012951,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980565.4268322,
+    "node_id": "node-1",
+    "cpu": 13.0,
+    "memory": 87.5,
+    "disk": 3.7,
+    "bytes_sent": 45639169,
+    "bytes_recv": 454903756,
+    "packets_sent": 139177,
+    "packets_recv": 381691,
+    "process_count": 296,
+    "anomaly_score": 0.02965112403035164,
+    "threshold": 0.0702714239599644,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980571.511182,
+    "node_id": "node-1",
+    "cpu": 12.5,
+    "memory": 86.8,
+    "disk": 3.7,
+    "bytes_sent": 45654824,
+    "bytes_recv": 454938983,
+    "packets_sent": 139221,
+    "packets_recv": 381821,
+    "process_count": 296,
+    "anomaly_score": 0.03416559472680092,
+    "threshold": 0.06991443619127477,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980577.6202931,
+    "node_id": "node-1",
+    "cpu": 34.3,
+    "memory": 91.1,
+    "disk": 3.7,
+    "bytes_sent": 45689865,
+    "bytes_recv": 454955057,
+    "packets_sent": 139263,
+    "packets_recv": 381911,
+    "process_count": 296,
+    "anomaly_score": 0.021277667954564095,
+    "threshold": 0.06933049525381406,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980583.7281132,
+    "node_id": "node-1",
+    "cpu": 19.1,
+    "memory": 91.4,
+    "disk": 3.7,
+    "bytes_sent": 45709389,
+    "bytes_recv": 454977227,
+    "packets_sent": 139302,
+    "packets_recv": 381958,
+    "process_count": 296,
+    "anomaly_score": 0.019018087536096573,
+    "threshold": 0.0687628550672742,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980589.8189409,
+    "node_id": "node-1",
+    "cpu": 48.7,
+    "memory": 93.6,
+    "disk": 3.7,
+    "bytes_sent": 45721944,
+    "bytes_recv": 454983493,
+    "packets_sent": 139324,
+    "packets_recv": 381974,
+    "process_count": 296,
+    "anomaly_score": 0.035513851791620255,
+    "threshold": 0.06850084203608474,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980595.9357207,
+    "node_id": "node-1",
+    "cpu": 52.1,
+    "memory": 93.7,
+    "disk": 3.7,
+    "bytes_sent": 45798423,
+    "bytes_recv": 455233224,
+    "packets_sent": 139494,
+    "packets_recv": 382274,
+    "process_count": 298,
+    "anomaly_score": 0.04743656516075134,
+    "threshold": 0.06881656228866928,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980602.0524852,
+    "node_id": "node-1",
+    "cpu": 25.0,
+    "memory": 87.4,
+    "disk": 3.7,
+    "bytes_sent": 45815555,
+    "bytes_recv": 455274916,
+    "packets_sent": 139548,
+    "packets_recv": 382391,
+    "process_count": 298,
+    "anomaly_score": 0.039004597812891006,
+    "threshold": 0.06868317873125035,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980608.2426147,
+    "node_id": "node-1",
+    "cpu": 25.0,
+    "memory": 88.7,
+    "disk": 3.7,
+    "bytes_sent": 45836241,
+    "bytes_recv": 455305330,
+    "packets_sent": 139602,
+    "packets_recv": 382459,
+    "process_count": 298,
+    "anomaly_score": 0.03270325809717178,
+    "threshold": 0.06834049134448536,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980614.4647431,
+    "node_id": "node-1",
+    "cpu": 28.6,
+    "memory": 90.1,
+    "disk": 3.7,
+    "bytes_sent": 45857654,
+    "bytes_recv": 455319173,
+    "packets_sent": 139634,
+    "packets_recv": 382497,
+    "process_count": 298,
+    "anomaly_score": 0.02952525019645691,
+    "threshold": 0.06793633266440598,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980620.8117087,
+    "node_id": "node-1",
+    "cpu": 16.3,
+    "memory": 90.8,
+    "disk": 3.7,
+    "bytes_sent": 45875707,
+    "bytes_recv": 455349590,
+    "packets_sent": 139684,
+    "packets_recv": 382570,
+    "process_count": 298,
+    "anomaly_score": 0.028607558459043503,
+    "threshold": 0.0675282057216347,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980626.9761372,
+    "node_id": "node-1",
+    "cpu": 11.7,
+    "memory": 91.1,
+    "disk": 3.7,
+    "bytes_sent": 45884178,
+    "bytes_recv": 455358344,
+    "packets_sent": 139714,
+    "packets_recv": 382605,
+    "process_count": 297,
+    "anomaly_score": 0.0247542392462492,
+    "threshold": 0.06749109886946093,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980633.154588,
+    "node_id": "node-1",
+    "cpu": 22.6,
+    "memory": 90.4,
+    "disk": 3.7,
+    "bytes_sent": 45919701,
+    "bytes_recv": 455379547,
+    "packets_sent": 139738,
+    "packets_recv": 382666,
+    "process_count": 296,
+    "anomaly_score": 0.019260110333561897,
+    "threshold": 0.06740262388459257,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980640.0164876,
+    "node_id": "node-1",
+    "cpu": 18.4,
+    "memory": 90.2,
+    "disk": 3.7,
+    "bytes_sent": 45923239,
+    "bytes_recv": 455380646,
+    "packets_sent": 139751,
+    "packets_recv": 382680,
+    "process_count": 297,
+    "anomaly_score": 0.02392282336950302,
+    "threshold": 0.067216467845239,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980646.1729324,
+    "node_id": "node-1",
+    "cpu": 43.8,
+    "memory": 93.4,
+    "disk": 3.7,
+    "bytes_sent": 46001991,
+    "bytes_recv": 455461941,
+    "packets_sent": 139859,
+    "packets_recv": 382827,
+    "process_count": 299,
+    "anomaly_score": 0.045119546353816986,
+    "threshold": 0.06758726989171385,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980652.3509834,
+    "node_id": "node-1",
+    "cpu": 12.6,
+    "memory": 88.7,
+    "disk": 3.7,
+    "bytes_sent": 46063525,
+    "bytes_recv": 455553053,
+    "packets_sent": 139998,
+    "packets_recv": 383017,
+    "process_count": 304,
+    "anomaly_score": 0.07853008806705475,
+    "threshold": 0.0707734428320397,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980658.4863117,
+    "node_id": "node-1",
+    "cpu": 13.2,
+    "memory": 90.0,
+    "disk": 3.7,
+    "bytes_sent": 46077994,
+    "bytes_recv": 456297063,
+    "packets_sent": 140151,
+    "packets_recv": 383549,
+    "process_count": 304,
+    "anomaly_score": 0.07431111484766006,
+    "threshold": 0.07312401695369217,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980664.6239097,
+    "node_id": "node-1",
+    "cpu": 24.7,
+    "memory": 90.3,
+    "disk": 3.7,
+    "bytes_sent": 46089423,
+    "bytes_recv": 456324261,
+    "packets_sent": 140186,
+    "packets_recv": 383613,
+    "process_count": 302,
+    "anomaly_score": 0.055179305374622345,
+    "threshold": 0.07379681731628072,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980670.8553028,
+    "node_id": "node-1",
+    "cpu": 70.2,
+    "memory": 93.7,
+    "disk": 3.7,
+    "bytes_sent": 46108381,
+    "bytes_recv": 456355982,
+    "packets_sent": 140234,
+    "packets_recv": 383663,
+    "process_count": 302,
+    "anomaly_score": 0.09344898164272308,
+    "threshold": 0.07826950601004812,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980677.0840914,
+    "node_id": "node-1",
+    "cpu": 53.0,
+    "memory": 93.2,
+    "disk": 3.7,
+    "bytes_sent": 46146752,
+    "bytes_recv": 456367244,
+    "packets_sent": 140280,
+    "packets_recv": 383718,
+    "process_count": 300,
+    "anomaly_score": 0.05765253305435181,
+    "threshold": 0.07881586887548778,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980683.3198562,
+    "node_id": "node-1",
+    "cpu": 66.0,
+    "memory": 92.4,
+    "disk": 3.7,
+    "bytes_sent": 46165546,
+    "bytes_recv": 456395080,
+    "packets_sent": 140331,
+    "packets_recv": 383773,
+    "process_count": 300,
+    "anomaly_score": 0.07028891146183014,
+    "threshold": 0.08015694105046398,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980689.438129,
+    "node_id": "node-1",
+    "cpu": 37.5,
+    "memory": 92.2,
+    "disk": 3.7,
+    "bytes_sent": 46170018,
+    "bytes_recv": 456395951,
+    "packets_sent": 140348,
+    "packets_recv": 383785,
+    "process_count": 298,
+    "anomaly_score": 0.03299015015363693,
+    "threshold": 0.08013942642880796,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980695.6451433,
+    "node_id": "node-1",
+    "cpu": 38.2,
+    "memory": 90.4,
+    "disk": 3.7,
+    "bytes_sent": 46204937,
+    "bytes_recv": 456430908,
+    "packets_sent": 140402,
+    "packets_recv": 383882,
+    "process_count": 297,
+    "anomaly_score": 0.027967525646090508,
+    "threshold": 0.08007476964075082,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980701.7600436,
+    "node_id": "node-1",
+    "cpu": 40.4,
+    "memory": 91.0,
+    "disk": 3.7,
+    "bytes_sent": 46268304,
+    "bytes_recv": 456475272,
+    "packets_sent": 140483,
+    "packets_recv": 383981,
+    "process_count": 297,
+    "anomaly_score": 0.028844088315963745,
+    "threshold": 0.08005553087406923,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980707.957188,
+    "node_id": "node-1",
+    "cpu": 37.1,
+    "memory": 91.3,
+    "disk": 3.7,
+    "bytes_sent": 46297213,
+    "bytes_recv": 456497314,
+    "packets_sent": 140549,
+    "packets_recv": 384056,
+    "process_count": 297,
+    "anomaly_score": 0.02718997374176979,
+    "threshold": 0.07999845482603857,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980714.1464384,
+    "node_id": "node-1",
+    "cpu": 50.7,
+    "memory": 92.0,
+    "disk": 3.7,
+    "bytes_sent": 46331571,
+    "bytes_recv": 456522988,
+    "packets_sent": 140615,
+    "packets_recv": 384112,
+    "process_count": 301,
+    "anomaly_score": 0.059633202850818634,
+    "threshold": 0.08086445488299365,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980720.338345,
+    "node_id": "node-1",
+    "cpu": 81.4,
+    "memory": 94.5,
+    "disk": 3.7,
+    "bytes_sent": 46410301,
+    "bytes_recv": 459025286,
+    "packets_sent": 141131,
+    "packets_recv": 385888,
+    "process_count": 302,
+    "anomaly_score": 0.11474594473838806,
+    "threshold": 0.08744924627386633,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980726.4931998,
+    "node_id": "node-1",
+    "cpu": 19.4,
+    "memory": 90.6,
+    "disk": 3.7,
+    "bytes_sent": 46446567,
+    "bytes_recv": 459176810,
+    "packets_sent": 141243,
+    "packets_recv": 386072,
+    "process_count": 301,
+    "anomaly_score": 0.04744759202003479,
+    "threshold": 0.08765677263181895,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980732.6486132,
+    "node_id": "node-1",
+    "cpu": 50.3,
+    "memory": 87.3,
+    "disk": 3.7,
+    "bytes_sent": 46462167,
+    "bytes_recv": 459203307,
+    "packets_sent": 141293,
+    "packets_recv": 386130,
+    "process_count": 303,
+    "anomaly_score": 0.08706161379814148,
+    "threshold": 0.09013989868575228,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980738.8613062,
+    "node_id": "node-1",
+    "cpu": 45.5,
+    "memory": 90.7,
+    "disk": 3.7,
+    "bytes_sent": 46522325,
+    "bytes_recv": 459336625,
+    "packets_sent": 141478,
+    "packets_recv": 386358,
+    "process_count": 306,
+    "anomaly_score": 0.0986151471734047,
+    "threshold": 0.09345000612013993,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980745.037484,
+    "node_id": "node-1",
+    "cpu": 29.7,
+    "memory": 93.3,
+    "disk": 3.7,
+    "bytes_sent": 46541424,
+    "bytes_recv": 459363316,
+    "packets_sent": 141525,
+    "packets_recv": 386416,
+    "process_count": 306,
+    "anomaly_score": 0.09436596930027008,
+    "threshold": 0.09597775008979298,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980751.2575433,
+    "node_id": "node-1",
+    "cpu": 42.4,
+    "memory": 91.4,
+    "disk": 3.7,
+    "bytes_sent": 46583292,
+    "bytes_recv": 459412436,
+    "packets_sent": 141624,
+    "packets_recv": 386523,
+    "process_count": 306,
+    "anomaly_score": 0.09628507494926453,
+    "threshold": 0.09834374849275494,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980757.3875306,
+    "node_id": "node-1",
+    "cpu": 44.0,
+    "memory": 88.2,
+    "disk": 3.7,
+    "bytes_sent": 46630301,
+    "bytes_recv": 459459450,
+    "packets_sent": 141673,
+    "packets_recv": 386640,
+    "process_count": 306,
+    "anomaly_score": 0.10580195486545563,
+    "threshold": 0.10155205603077957,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980763.526102,
+    "node_id": "node-1",
+    "cpu": 61.5,
+    "memory": 89.2,
+    "disk": 3.7,
+    "bytes_sent": 46733079,
+    "bytes_recv": 459804384,
+    "packets_sent": 141989,
+    "packets_recv": 387126,
+    "process_count": 307,
+    "anomaly_score": 0.12749873101711273,
+    "threshold": 0.10754057755780427,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980769.6597216,
+    "node_id": "node-1",
+    "cpu": 30.7,
+    "memory": 89.3,
+    "disk": 3.7,
+    "bytes_sent": 46778569,
+    "bytes_recv": 460017952,
+    "packets_sent": 142215,
+    "packets_recv": 387455,
+    "process_count": 307,
+    "anomaly_score": 0.10637462139129639,
+    "threshold": 0.11034425724823446,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980775.802485,
+    "node_id": "node-1",
+    "cpu": 17.7,
+    "memory": 89.0,
+    "disk": 3.7,
+    "bytes_sent": 46818530,
+    "bytes_recv": 460040768,
+    "packets_sent": 142271,
+    "packets_recv": 387523,
+    "process_count": 307,
+    "anomaly_score": 0.10746325552463531,
+    "threshold": 0.11351654569224279,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980781.9523945,
+    "node_id": "node-1",
+    "cpu": 15.6,
+    "memory": 87.5,
+    "disk": 3.7,
+    "bytes_sent": 46847769,
+    "bytes_recv": 460072049,
+    "packets_sent": 142335,
+    "packets_recv": 387624,
+    "process_count": 307,
+    "anomaly_score": 0.11571896821260452,
+    "threshold": 0.11705641647061538,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980788.0790627,
+    "node_id": "node-1",
+    "cpu": 44.4,
+    "memory": 90.1,
+    "disk": 3.7,
+    "bytes_sent": 46905898,
+    "bytes_recv": 460119803,
+    "packets_sent": 142406,
+    "packets_recv": 387743,
+    "process_count": 306,
+    "anomaly_score": 0.09911763668060303,
+    "threshold": 0.11810721437130224,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980794.2360098,
+    "node_id": "node-1",
+    "cpu": 66.7,
+    "memory": 93.7,
+    "disk": 3.7,
+    "bytes_sent": 46955375,
+    "bytes_recv": 460185740,
+    "packets_sent": 142544,
+    "packets_recv": 387925,
+    "process_count": 305,
+    "anomaly_score": 0.11332666873931885,
+    "threshold": 0.12080018441108312,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980800.3742437,
+    "node_id": "node-1",
+    "cpu": 58.3,
+    "memory": 90.3,
+    "disk": 3.7,
+    "bytes_sent": 47061421,
+    "bytes_recv": 460441131,
+    "packets_sent": 142822,
+    "packets_recv": 388316,
+    "process_count": 305,
+    "anomaly_score": 0.10059203952550888,
+    "threshold": 0.12285146606052756,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980806.55087,
+    "node_id": "node-1",
+    "cpu": 77.4,
+    "memory": 93.4,
+    "disk": 3.7,
+    "bytes_sent": 47117025,
+    "bytes_recv": 460613373,
+    "packets_sent": 142973,
+    "packets_recv": 388556,
+    "process_count": 305,
+    "anomaly_score": 0.12806469202041626,
+    "threshold": 0.12728297680055511,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980812.726886,
+    "node_id": "node-1",
+    "cpu": 51.0,
+    "memory": 88.9,
+    "disk": 3.7,
+    "bytes_sent": 47139444,
+    "bytes_recv": 460645867,
+    "packets_sent": 143075,
+    "packets_recv": 388690,
+    "process_count": 305,
+    "anomaly_score": 0.09791848063468933,
+    "threshold": 0.1289935002760406,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980818.8464873,
+    "node_id": "node-1",
+    "cpu": 34.4,
+    "memory": 85.9,
+    "disk": 3.7,
+    "bytes_sent": 47188825,
+    "bytes_recv": 460665173,
+    "packets_sent": 143132,
+    "packets_recv": 388774,
+    "process_count": 303,
+    "anomaly_score": 0.0890669971704483,
+    "threshold": 0.12966158102272424,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980824.9742613,
+    "node_id": "node-1",
+    "cpu": 7.0,
+    "memory": 86.8,
+    "disk": 3.7,
+    "bytes_sent": 47429167,
+    "bytes_recv": 460715227,
+    "packets_sent": 143349,
+    "packets_recv": 388999,
+    "process_count": 302,
+    "anomaly_score": 0.07539237290620804,
+    "threshold": 0.1302280404503404,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980831.1020098,
+    "node_id": "node-1",
+    "cpu": 17.6,
+    "memory": 87.1,
+    "disk": 3.7,
+    "bytes_sent": 47448745,
+    "bytes_recv": 460733566,
+    "packets_sent": 143402,
+    "packets_recv": 389063,
+    "process_count": 302,
+    "anomaly_score": 0.06997598707675934,
+    "threshold": 0.1305897132752853,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980837.232253,
+    "node_id": "node-1",
+    "cpu": 25.2,
+    "memory": 84.5,
+    "disk": 3.7,
+    "bytes_sent": 47464144,
+    "bytes_recv": 460739688,
+    "packets_sent": 143435,
+    "packets_recv": 389102,
+    "process_count": 302,
+    "anomaly_score": 0.09295354783535004,
+    "threshold": 0.13179173343656547,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980843.3548648,
+    "node_id": "node-1",
+    "cpu": 4.2,
+    "memory": 85.8,
+    "disk": 3.7,
+    "bytes_sent": 47472812,
+    "bytes_recv": 460754551,
+    "packets_sent": 143462,
+    "packets_recv": 389156,
+    "process_count": 302,
+    "anomaly_score": 0.08504336327314377,
+    "threshold": 0.13265136536643257,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980849.4746408,
+    "node_id": "node-1",
+    "cpu": 17.9,
+    "memory": 87.8,
+    "disk": 3.7,
+    "bytes_sent": 47506909,
+    "bytes_recv": 460768975,
+    "packets_sent": 143554,
+    "packets_recv": 389268,
+    "process_count": 302,
+    "anomaly_score": 0.06565595418214798,
+    "threshold": 0.13263569223375518,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980855.6447418,
+    "node_id": "node-1",
+    "cpu": 50.2,
+    "memory": 89.6,
+    "disk": 3.7,
+    "bytes_sent": 47536321,
+    "bytes_recv": 460800401,
+    "packets_sent": 143695,
+    "packets_recv": 389344,
+    "process_count": 303,
+    "anomaly_score": 0.07712360471487045,
+    "threshold": 0.13284503017383675,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980861.796596,
+    "node_id": "node-1",
+    "cpu": 17.9,
+    "memory": 91.5,
+    "disk": 3.7,
+    "bytes_sent": 47572431,
+    "bytes_recv": 460834375,
+    "packets_sent": 143781,
+    "packets_recv": 389426,
+    "process_count": 303,
+    "anomaly_score": 0.0639466643333435,
+    "threshold": 0.1327836699737091,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980867.9473977,
+    "node_id": "node-1",
+    "cpu": 27.1,
+    "memory": 91.5,
+    "disk": 3.7,
+    "bytes_sent": 47598174,
+    "bytes_recv": 460860997,
+    "packets_sent": 143843,
+    "packets_recv": 389512,
+    "process_count": 303,
+    "anomaly_score": 0.06374596804380417,
+    "threshold": 0.13257815522589658,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980874.085682,
+    "node_id": "node-1",
+    "cpu": 5.4,
+    "memory": 91.1,
+    "disk": 3.7,
+    "bytes_sent": 47623702,
+    "bytes_recv": 460905864,
+    "packets_sent": 143915,
+    "packets_recv": 389620,
+    "process_count": 303,
+    "anomaly_score": 0.0684516653418541,
+    "threshold": 0.13246894187219235,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980880.207968,
+    "node_id": "node-1",
+    "cpu": 21.7,
+    "memory": 91.0,
+    "disk": 3.7,
+    "bytes_sent": 47632150,
+    "bytes_recv": 460909495,
+    "packets_sent": 143944,
+    "packets_recv": 389651,
+    "process_count": 303,
+    "anomaly_score": 0.06367822736501694,
+    "threshold": 0.13234758405832686,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980886.398554,
+    "node_id": "node-1",
+    "cpu": 19.4,
+    "memory": 91.0,
+    "disk": 3.7,
+    "bytes_sent": 47635017,
+    "bytes_recv": 460910008,
+    "packets_sent": 143949,
+    "packets_recv": 389658,
+    "process_count": 302,
+    "anomaly_score": 0.055744729936122894,
+    "threshold": 0.13170978836790342,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980892.5519223,
+    "node_id": "node-1",
+    "cpu": 20.7,
+    "memory": 92.0,
+    "disk": 3.7,
+    "bytes_sent": 47657606,
+    "bytes_recv": 460942404,
+    "packets_sent": 144006,
+    "packets_recv": 389724,
+    "process_count": 302,
+    "anomaly_score": 0.05593760311603546,
+    "threshold": 0.1309099617910495,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980898.7568488,
+    "node_id": "node-1",
+    "cpu": 38.2,
+    "memory": 93.6,
+    "disk": 3.7,
+    "bytes_sent": 47661276,
+    "bytes_recv": 460946585,
+    "packets_sent": 144021,
+    "packets_recv": 389740,
+    "process_count": 302,
+    "anomaly_score": 0.06305387616157532,
+    "threshold": 0.13069766290163215,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980905.0455515,
+    "node_id": "node-1",
+    "cpu": 10.3,
+    "memory": 88.7,
+    "disk": 3.7,
+    "bytes_sent": 47678712,
+    "bytes_recv": 460982378,
+    "packets_sent": 144060,
+    "packets_recv": 389810,
+    "process_count": 302,
+    "anomaly_score": 0.0634646862745285,
+    "threshold": 0.1306925466643701,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980911.2526538,
+    "node_id": "node-1",
+    "cpu": 12.1,
+    "memory": 89.1,
+    "disk": 3.7,
+    "bytes_sent": 47688637,
+    "bytes_recv": 460997919,
+    "packets_sent": 144086,
+    "packets_recv": 389841,
+    "process_count": 302,
+    "anomaly_score": 0.06128281354904175,
+    "threshold": 0.13051145701543754,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980917.4357753,
+    "node_id": "node-1",
+    "cpu": 9.8,
+    "memory": 89.2,
+    "disk": 3.7,
+    "bytes_sent": 47691530,
+    "bytes_recv": 460998300,
+    "packets_sent": 144092,
+    "packets_recv": 389846,
+    "process_count": 300,
+    "anomaly_score": 0.047188758850097656,
+    "threshold": 0.13018154741470933,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980923.6263685,
+    "node_id": "node-1",
+    "cpu": 10.0,
+    "memory": 89.9,
+    "disk": 3.7,
+    "bytes_sent": 47736656,
+    "bytes_recv": 461022087,
+    "packets_sent": 144131,
+    "packets_recv": 389900,
+    "process_count": 301,
+    "anomaly_score": 0.05217611417174339,
+    "threshold": 0.12966908613646677,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980929.8006873,
+    "node_id": "node-1",
+    "cpu": 38.6,
+    "memory": 92.4,
+    "disk": 3.7,
+    "bytes_sent": 47795372,
+    "bytes_recv": 461068051,
+    "packets_sent": 144198,
+    "packets_recv": 390026,
+    "process_count": 301,
+    "anomaly_score": 0.05289039388298988,
+    "threshold": 0.129081795086821,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980936.0502107,
+    "node_id": "node-1",
+    "cpu": 29.7,
+    "memory": 92.1,
+    "disk": 3.7,
+    "bytes_sent": 47816137,
+    "bytes_recv": 461107039,
+    "packets_sent": 144287,
+    "packets_recv": 390144,
+    "process_count": 301,
+    "anomaly_score": 0.04941950738430023,
+    "threshold": 0.12831605645341207,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980942.3303716,
+    "node_id": "node-1",
+    "cpu": 29.8,
+    "memory": 93.1,
+    "disk": 3.7,
+    "bytes_sent": 47832024,
+    "bytes_recv": 461129612,
+    "packets_sent": 144352,
+    "packets_recv": 390223,
+    "process_count": 301,
+    "anomaly_score": 0.05153397098183632,
+    "threshold": 0.1271605380875469,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980948.523676,
+    "node_id": "node-1",
+    "cpu": 77.5,
+    "memory": 95.4,
+    "disk": 3.7,
+    "bytes_sent": 47866052,
+    "bytes_recv": 461196347,
+    "packets_sent": 144481,
+    "packets_recv": 390373,
+    "process_count": 303,
+    "anomaly_score": 0.12100406736135483,
+    "threshold": 0.1287859843355736,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980954.6722968,
+    "node_id": "node-1",
+    "cpu": 69.1,
+    "memory": 87.9,
+    "disk": 3.7,
+    "bytes_sent": 48021184,
+    "bytes_recv": 461651476,
+    "packets_sent": 145025,
+    "packets_recv": 391041,
+    "process_count": 301,
+    "anomaly_score": 0.09082600474357605,
+    "threshold": 0.1291409307849744,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980961.02768,
+    "node_id": "node-1",
+    "cpu": 60.2,
+    "memory": 87.3,
+    "disk": 3.7,
+    "bytes_sent": 48418112,
+    "bytes_recv": 463937395,
+    "packets_sent": 146005,
+    "packets_recv": 393324,
+    "process_count": 303,
+    "anomaly_score": 0.0987938791513443,
+    "threshold": 0.12991275194744353,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980967.3046384,
+    "node_id": "node-1",
+    "cpu": 48.0,
+    "memory": 87.4,
+    "disk": 3.7,
+    "bytes_sent": 48486061,
+    "bytes_recv": 465241056,
+    "packets_sent": 146236,
+    "packets_recv": 394451,
+    "process_count": 303,
+    "anomaly_score": 0.08657218515872955,
+    "threshold": 0.1302207633819007,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980973.514328,
+    "node_id": "node-1",
+    "cpu": 70.9,
+    "memory": 92.9,
+    "disk": 3.7,
+    "bytes_sent": 49041001,
+    "bytes_recv": 466352999,
+    "packets_sent": 146981,
+    "packets_recv": 395774,
+    "process_count": 304,
+    "anomaly_score": 0.10833664238452911,
+    "threshold": 0.13160806006209644,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980979.7743766,
+    "node_id": "node-1",
+    "cpu": 97.2,
+    "memory": 94.6,
+    "disk": 3.7,
+    "bytes_sent": 51072873,
+    "bytes_recv": 468049164,
+    "packets_sent": 148385,
+    "packets_recv": 398584,
+    "process_count": 304,
+    "anomaly_score": 0.16377179324626923,
+    "threshold": 0.13801593010036137,
+    "is_anomaly": true,
+    "action": "KILL_PROCESS",
+    "reason": "Abnormal CPU usage detected",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980986.12421,
+    "node_id": "node-1",
+    "cpu": 80.6,
+    "memory": 92.5,
+    "disk": 3.7,
+    "bytes_sent": 51615420,
+    "bytes_recv": 473104048,
+    "packets_sent": 149421,
+    "packets_recv": 403242,
+    "process_count": 304,
+    "anomaly_score": 0.12440641224384308,
+    "threshold": 0.14032376581946568,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980992.4222124,
+    "node_id": "node-1",
+    "cpu": 26.4,
+    "memory": 88.3,
+    "disk": 3.7,
+    "bytes_sent": 52235456,
+    "bytes_recv": 473205654,
+    "packets_sent": 150093,
+    "packets_recv": 404133,
+    "process_count": 304,
+    "anomaly_score": 0.08536321669816971,
+    "threshold": 0.14055816576801652,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765980999.5451944,
+    "node_id": "node-1",
+    "cpu": 34.7,
+    "memory": 87.8,
+    "disk": 3.7,
+    "bytes_sent": 52703342,
+    "bytes_recv": 473278161,
+    "packets_sent": 150787,
+    "packets_recv": 404959,
+    "process_count": 304,
+    "anomaly_score": 0.09080001711845398,
+    "threshold": 0.14013624103352632,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981005.7883315,
+    "node_id": "node-1",
+    "cpu": 65.2,
+    "memory": 89.1,
+    "disk": 3.7,
+    "bytes_sent": 53365438,
+    "bytes_recv": 473461748,
+    "packets_sent": 151380,
+    "packets_recv": 405773,
+    "process_count": 304,
+    "anomaly_score": 0.10915456712245941,
+    "threshold": 0.14008287215885618,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981012.084108,
+    "node_id": "node-1",
+    "cpu": 50.7,
+    "memory": 91.1,
+    "disk": 3.7,
+    "bytes_sent": 54090436,
+    "bytes_recv": 473751866,
+    "packets_sent": 152171,
+    "packets_recv": 406824,
+    "process_count": 303,
+    "anomaly_score": 0.08165900409221649,
+    "threshold": 0.13888155590296195,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981018.2670758,
+    "node_id": "node-1",
+    "cpu": 28.9,
+    "memory": 92.1,
+    "disk": 3.7,
+    "bytes_sent": 55005112,
+    "bytes_recv": 473866828,
+    "packets_sent": 153121,
+    "packets_recv": 407872,
+    "process_count": 303,
+    "anomaly_score": 0.07254759967327118,
+    "threshold": 0.13732311792300964,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981024.5242584,
+    "node_id": "node-1",
+    "cpu": 41.9,
+    "memory": 93.7,
+    "disk": 3.7,
+    "bytes_sent": 56272953,
+    "bytes_recv": 473982726,
+    "packets_sent": 154540,
+    "packets_recv": 409083,
+    "process_count": 303,
+    "anomaly_score": 0.08208934962749481,
+    "threshold": 0.13723070880242563,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981030.7403002,
+    "node_id": "node-1",
+    "cpu": 25.8,
+    "memory": 93.6,
+    "disk": 3.7,
+    "bytes_sent": 57462588,
+    "bytes_recv": 474331277,
+    "packets_sent": 155536,
+    "packets_recv": 410225,
+    "process_count": 303,
+    "anomaly_score": 0.07941152900457382,
+    "threshold": 0.1359098063865543,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981036.9717767,
+    "node_id": "node-1",
+    "cpu": 60.7,
+    "memory": 90.2,
+    "disk": 3.7,
+    "bytes_sent": 58882841,
+    "bytes_recv": 474504592,
+    "packets_sent": 156920,
+    "packets_recv": 411418,
+    "process_count": 304,
+    "anomaly_score": 0.11059999465942383,
+    "threshold": 0.1364247676128844,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981043.2981594,
+    "node_id": "node-1",
+    "cpu": 37.8,
+    "memory": 86.3,
+    "disk": 3.7,
+    "bytes_sent": 60641100,
+    "bytes_recv": 474741898,
+    "packets_sent": 158571,
+    "packets_recv": 413159,
+    "process_count": 304,
+    "anomaly_score": 0.12137246131896973,
+    "threshold": 0.13803846506887196,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981049.6269753,
+    "node_id": "node-1",
+    "cpu": 49.6,
+    "memory": 88.9,
+    "disk": 3.7,
+    "bytes_sent": 62327840,
+    "bytes_recv": 474929017,
+    "packets_sent": 160366,
+    "packets_recv": 414682,
+    "process_count": 304,
+    "anomaly_score": 0.1143551915884018,
+    "threshold": 0.13881691652793335,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981056.0311208,
+    "node_id": "node-1",
+    "cpu": 89.6,
+    "memory": 91.4,
+    "disk": 3.7,
+    "bytes_sent": 64459824,
+    "bytes_recv": 475103250,
+    "packets_sent": 162428,
+    "packets_recv": 416291,
+    "process_count": 304,
+    "anomaly_score": 0.1669359803199768,
+    "threshold": 0.1448508344063373,
+    "is_anomaly": true,
+    "action": "KILL_PROCESS",
+    "reason": "Abnormal CPU usage detected",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981062.4863553,
+    "node_id": "node-1",
+    "cpu": 89.0,
+    "memory": 93.9,
+    "disk": 3.7,
+    "bytes_sent": 65617641,
+    "bytes_recv": 475225132,
+    "packets_sent": 163923,
+    "packets_recv": 417485,
+    "process_count": 304,
+    "anomaly_score": 0.1706348955631256,
+    "threshold": 0.1508024032257924,
+    "is_anomaly": true,
+    "action": "KILL_PROCESS",
+    "reason": "Abnormal CPU usage detected",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981069.0278456,
+    "node_id": "node-1",
+    "cpu": 85.7,
+    "memory": 93.3,
+    "disk": 3.7,
+    "bytes_sent": 66861144,
+    "bytes_recv": 475341540,
+    "packets_sent": 165211,
+    "packets_recv": 418536,
+    "process_count": 305,
+    "anomaly_score": 0.1749468296766281,
+    "threshold": 0.156531156530491,
+    "is_anomaly": true,
+    "action": "KILL_PROCESS",
+    "reason": "Abnormal CPU usage detected",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981075.5676236,
+    "node_id": "node-1",
+    "cpu": 80.2,
+    "memory": 88.7,
+    "disk": 3.7,
+    "bytes_sent": 67803902,
+    "bytes_recv": 475482125,
+    "packets_sent": 166456,
+    "packets_recv": 419595,
+    "process_count": 306,
+    "anomaly_score": 0.18773521482944489,
+    "threshold": 0.16242016701454418,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981081.9250746,
+    "node_id": "node-1",
+    "cpu": 71.6,
+    "memory": 90.9,
+    "disk": 3.7,
+    "bytes_sent": 68666623,
+    "bytes_recv": 475610644,
+    "packets_sent": 167679,
+    "packets_recv": 420565,
+    "process_count": 306,
+    "anomaly_score": 0.16813035309314728,
+    "threshold": 0.16667954645017424,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981088.0187306,
+    "node_id": "node-1",
+    "cpu": 56.4,
+    "memory": 84.9,
+    "disk": 3.7,
+    "bytes_sent": 69505624,
+    "bytes_recv": 475708346,
+    "packets_sent": 168675,
+    "packets_recv": 421570,
+    "process_count": 306,
+    "anomaly_score": 0.19769936800003052,
+    "threshold": 0.17398635914883676,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981094.2084827,
+    "node_id": "node-1",
+    "cpu": 43.3,
+    "memory": 86.3,
+    "disk": 3.7,
+    "bytes_sent": 70193715,
+    "bytes_recv": 475807742,
+    "packets_sent": 169647,
+    "packets_recv": 422487,
+    "process_count": 305,
+    "anomaly_score": 0.1659477949142456,
+    "threshold": 0.1772294850485806,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981100.3582003,
+    "node_id": "node-1",
+    "cpu": 33.5,
+    "memory": 87.4,
+    "disk": 3.7,
+    "bytes_sent": 70989447,
+    "bytes_recv": 475963973,
+    "packets_sent": 170698,
+    "packets_recv": 423529,
+    "process_count": 304,
+    "anomaly_score": 0.14683929085731506,
+    "threshold": 0.17936906208044923,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981106.4967425,
+    "node_id": "node-1",
+    "cpu": 66.8,
+    "memory": 86.7,
+    "disk": 3.7,
+    "bytes_sent": 71825200,
+    "bytes_recv": 476082861,
+    "packets_sent": 171828,
+    "packets_recv": 424481,
+    "process_count": 304,
+    "anomaly_score": 0.1819300651550293,
+    "threshold": 0.18396310367713772,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981112.5988693,
+    "node_id": "node-1",
+    "cpu": 82.0,
+    "memory": 86.6,
+    "disk": 3.7,
+    "bytes_sent": 72802426,
+    "bytes_recv": 476186929,
+    "packets_sent": 172844,
+    "packets_recv": 425379,
+    "process_count": 304,
+    "anomaly_score": 0.2098885029554367,
+    "threshold": 0.19161301271719594,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981118.7284715,
+    "node_id": "node-1",
+    "cpu": 45.9,
+    "memory": 84.6,
+    "disk": 3.7,
+    "bytes_sent": 73525046,
+    "bytes_recv": 476300360,
+    "packets_sent": 174031,
+    "packets_recv": 426393,
+    "process_count": 304,
+    "anomaly_score": 0.19308726489543915,
+    "threshold": 0.19621284798862848,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981124.8306625,
+    "node_id": "node-1",
+    "cpu": 54.7,
+    "memory": 85.1,
+    "disk": 3.7,
+    "bytes_sent": 74375866,
+    "bytes_recv": 476397891,
+    "packets_sent": 175180,
+    "packets_recv": 427388,
+    "process_count": 303,
+    "anomaly_score": 0.18994146585464478,
+    "threshold": 0.2011432386538678,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981130.9892929,
+    "node_id": "node-1",
+    "cpu": 59.5,
+    "memory": 86.0,
+    "disk": 3.7,
+    "bytes_sent": 75292808,
+    "bytes_recv": 476520987,
+    "packets_sent": 176322,
+    "packets_recv": 428521,
+    "process_count": 302,
+    "anomaly_score": 0.18187682330608368,
+    "threshold": 0.20524136956844508,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981137.1368945,
+    "node_id": "node-1",
+    "cpu": 59.1,
+    "memory": 87.3,
+    "disk": 3.7,
+    "bytes_sent": 76103097,
+    "bytes_recv": 476610071,
+    "packets_sent": 177330,
+    "packets_recv": 429452,
+    "process_count": 302,
+    "anomaly_score": 0.17293396592140198,
+    "threshold": 0.2084627096772111,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981143.2281702,
+    "node_id": "node-1",
+    "cpu": 50.9,
+    "memory": 89.9,
+    "disk": 3.7,
+    "bytes_sent": 76929152,
+    "bytes_recv": 476720412,
+    "packets_sent": 178310,
+    "packets_recv": 430435,
+    "process_count": 302,
+    "anomaly_score": 0.15259571373462677,
+    "threshold": 0.21020831220584757,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981149.3994086,
+    "node_id": "node-1",
+    "cpu": 37.7,
+    "memory": 90.2,
+    "disk": 3.7,
+    "bytes_sent": 77792624,
+    "bytes_recv": 476804514,
+    "packets_sent": 179350,
+    "packets_recv": 431274,
+    "process_count": 302,
+    "anomaly_score": 0.1481356918811798,
+    "threshold": 0.2117229851213988,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981155.5595572,
+    "node_id": "node-1",
+    "cpu": 82.2,
+    "memory": 94.2,
+    "disk": 3.7,
+    "bytes_sent": 78457837,
+    "bytes_recv": 476893299,
+    "packets_sent": 180423,
+    "packets_recv": 432146,
+    "process_count": 301,
+    "anomaly_score": 0.1889132261276245,
+    "threshold": 0.21578723985507492,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981161.7879705,
+    "node_id": "node-1",
+    "cpu": 53.5,
+    "memory": 89.3,
+    "disk": 3.7,
+    "bytes_sent": 79398880,
+    "bytes_recv": 476981941,
+    "packets_sent": 181664,
+    "packets_recv": 433011,
+    "process_count": 301,
+    "anomaly_score": 0.1644134223461151,
+    "threshold": 0.21777452244594092,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981168.1101623,
+    "node_id": "node-1",
+    "cpu": 79.7,
+    "memory": 92.7,
+    "disk": 3.7,
+    "bytes_sent": 80300380,
+    "bytes_recv": 477096855,
+    "packets_sent": 182745,
+    "packets_recv": 434024,
+    "process_count": 301,
+    "anomaly_score": 0.19220665097236633,
+    "threshold": 0.22165830623306032,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981174.360884,
+    "node_id": "node-1",
+    "cpu": 73.5,
+    "memory": 89.5,
+    "disk": 3.7,
+    "bytes_sent": 81343925,
+    "bytes_recv": 477199330,
+    "packets_sent": 183752,
+    "packets_recv": 434951,
+    "process_count": 301,
+    "anomaly_score": 0.19691352546215057,
+    "threshold": 0.22543536002301676,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981180.5286763,
+    "node_id": "node-1",
+    "cpu": 75.2,
+    "memory": 88.8,
+    "disk": 3.7,
+    "bytes_sent": 82113610,
+    "bytes_recv": 477293721,
+    "packets_sent": 184826,
+    "packets_recv": 435825,
+    "process_count": 301,
+    "anomaly_score": 0.20796111226081848,
+    "threshold": 0.22980732369475637,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981186.7263951,
+    "node_id": "node-1",
+    "cpu": 67.7,
+    "memory": 85.6,
+    "disk": 3.7,
+    "bytes_sent": 83021027,
+    "bytes_recv": 477385854,
+    "packets_sent": 185941,
+    "packets_recv": 436749,
+    "process_count": 301,
+    "anomaly_score": 0.2320709377527237,
+    "threshold": 0.23611017896233516,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981192.8701837,
+    "node_id": "node-1",
+    "cpu": 38.8,
+    "memory": 87.4,
+    "disk": 3.7,
+    "bytes_sent": 83862112,
+    "bytes_recv": 477465573,
+    "packets_sent": 187056,
+    "packets_recv": 437542,
+    "process_count": 301,
+    "anomaly_score": 0.1942262053489685,
+    "threshold": 0.23878459872254904,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981199.097365,
+    "node_id": "node-1",
+    "cpu": 63.6,
+    "memory": 87.6,
+    "disk": 3.7,
+    "bytes_sent": 85070229,
+    "bytes_recv": 477535748,
+    "packets_sent": 188467,
+    "packets_recv": 438356,
+    "process_count": 301,
+    "anomaly_score": 0.2191198319196701,
+    "threshold": 0.24279222189411598,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981205.3086753,
+    "node_id": "node-1",
+    "cpu": 49.4,
+    "memory": 88.3,
+    "disk": 3.7,
+    "bytes_sent": 86045751,
+    "bytes_recv": 477629289,
+    "packets_sent": 189728,
+    "packets_recv": 439201,
+    "process_count": 301,
+    "anomaly_score": 0.2063169777393341,
+    "threshold": 0.24544483617272492,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981211.527728,
+    "node_id": "node-1",
+    "cpu": 70.3,
+    "memory": 87.6,
+    "disk": 3.7,
+    "bytes_sent": 86903708,
+    "bytes_recv": 477733139,
+    "packets_sent": 190832,
+    "packets_recv": 440218,
+    "process_count": 301,
+    "anomaly_score": 0.23910361528396606,
+    "threshold": 0.25068100653487513,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981217.7187,
+    "node_id": "node-1",
+    "cpu": 40.9,
+    "memory": 88.3,
+    "disk": 3.7,
+    "bytes_sent": 87516440,
+    "bytes_recv": 477833243,
+    "packets_sent": 191818,
+    "packets_recv": 441128,
+    "process_count": 301,
+    "anomaly_score": 0.21090936660766602,
+    "threshold": 0.25323939601152184,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981223.9578588,
+    "node_id": "node-1",
+    "cpu": 54.8,
+    "memory": 90.0,
+    "disk": 3.7,
+    "bytes_sent": 89331935,
+    "bytes_recv": 477962029,
+    "packets_sent": 193573,
+    "packets_recv": 442229,
+    "process_count": 301,
+    "anomaly_score": 0.22106850147247314,
+    "threshold": 0.25611633772351095,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981230.1668227,
+    "node_id": "node-1",
+    "cpu": 38.3,
+    "memory": 90.6,
+    "disk": 3.7,
+    "bytes_sent": 90005380,
+    "bytes_recv": 478071542,
+    "packets_sent": 194724,
+    "packets_recv": 443217,
+    "process_count": 301,
+    "anomaly_score": 0.21291586756706238,
+    "threshold": 0.25735640888762534,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981236.3088062,
+    "node_id": "node-1",
+    "cpu": 54.2,
+    "memory": 90.8,
+    "disk": 3.7,
+    "bytes_sent": 91066248,
+    "bytes_recv": 478204455,
+    "packets_sent": 195935,
+    "packets_recv": 444338,
+    "process_count": 301,
+    "anomaly_score": 0.22872309386730194,
+    "threshold": 0.25955598897042537,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981242.5147114,
+    "node_id": "node-1",
+    "cpu": 29.5,
+    "memory": 91.1,
+    "disk": 3.7,
+    "bytes_sent": 91905954,
+    "bytes_recv": 478311153,
+    "packets_sent": 197178,
+    "packets_recv": 445381,
+    "process_count": 301,
+    "anomaly_score": 0.22222201526165009,
+    "threshold": 0.2608341114585113,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981248.656248,
+    "node_id": "node-1",
+    "cpu": 68.9,
+    "memory": 91.8,
+    "disk": 3.7,
+    "bytes_sent": 92754612,
+    "bytes_recv": 478428180,
+    "packets_sent": 198277,
+    "packets_recv": 446456,
+    "process_count": 301,
+    "anomaly_score": 0.25285863876342773,
+    "threshold": 0.2638657308141136,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981254.8064392,
+    "node_id": "node-1",
+    "cpu": 93.3,
+    "memory": 93.4,
+    "disk": 3.7,
+    "bytes_sent": 93714494,
+    "bytes_recv": 478530268,
+    "packets_sent": 199325,
+    "packets_recv": 447527,
+    "process_count": 302,
+    "anomaly_score": 0.30274665355682373,
+    "threshold": 0.2717094106945871,
+    "is_anomaly": true,
+    "action": "KILL_PROCESS",
+    "reason": "Abnormal CPU usage detected",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981261.561297,
+    "node_id": "node-1",
+    "cpu": 72.6,
+    "memory": 92.6,
+    "disk": 3.7,
+    "bytes_sent": 94662176,
+    "bytes_recv": 478653142,
+    "packets_sent": 200612,
+    "packets_recv": 448486,
+    "process_count": 303,
+    "anomaly_score": 0.28048425912857056,
+    "threshold": 0.2789177594338177,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981267.9102583,
+    "node_id": "node-1",
+    "cpu": 66.8,
+    "memory": 90.3,
+    "disk": 3.7,
+    "bytes_sent": 95734893,
+    "bytes_recv": 478777191,
+    "packets_sent": 201805,
+    "packets_recv": 449586,
+    "process_count": 303,
+    "anomaly_score": 0.2880980372428894,
+    "threshold": 0.2855966581058271,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981274.4932454,
+    "node_id": "node-1",
+    "cpu": 56.4,
+    "memory": 88.2,
+    "disk": 3.7,
+    "bytes_sent": 96535088,
+    "bytes_recv": 478883639,
+    "packets_sent": 202953,
+    "packets_recv": 450597,
+    "process_count": 303,
+    "anomaly_score": 0.2976227402687073,
+    "threshold": 0.2929159679462182,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981280.8332615,
+    "node_id": "node-1",
+    "cpu": 54.6,
+    "memory": 88.8,
+    "disk": 3.7,
+    "bytes_sent": 97562034,
+    "bytes_recv": 479008365,
+    "packets_sent": 204340,
+    "packets_recv": 451663,
+    "process_count": 303,
+    "anomaly_score": 0.29920414090156555,
+    "threshold": 0.299300506635331,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981287.2043025,
+    "node_id": "node-1",
+    "cpu": 57.1,
+    "memory": 88.9,
+    "disk": 3.7,
+    "bytes_sent": 98251669,
+    "bytes_recv": 479100088,
+    "packets_sent": 205374,
+    "packets_recv": 452523,
+    "process_count": 303,
+    "anomaly_score": 0.3060576319694519,
+    "threshold": 0.3065301937686095,
+    "is_anomaly": false,
+    "action": "NONE",
+    "reason": "Normal behavior",
+    "explanation": [
+      "Unusual number of running processes"
+    ]
+  },
+  {
+    "timestamp": 1765981293.5511472,
+    "node_id": "node-1",
+    "cpu": 81.0,
+    "memory": 90.9,
+    "disk": 3.7,
+    "bytes_sent": 99066072,
+    "bytes_recv": 479177669,
+    "packets_sent": 206461,
+    "packets_recv": 453331,
+    "process_count": 306,
+    "anomaly_score": 0.35131320357322693,
+    "threshold": 0.3187538765863838,
+    "is_anomaly": true,
+    "action": "ALERT_ONLY",
+    "reason": "Anomaly detected, monitoring",
+    "explanation": [
+      "High CPU usage",
+      "Unusual number of running processes"
+    ]
+  }
+]
